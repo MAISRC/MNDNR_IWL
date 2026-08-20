@@ -5,7 +5,7 @@ date: today
 output: html_document
 ---
 
-*VERSION 1.0.0. AUG. 3RD 2026.*
+*VERSION 1.0.1. AUG. 20TH 2026.*
 
 This document contains all the code needed to recreate Dr. Alex Bajcz' transformation of the MN DNR's Infested Waters List document for use in programmatic work and data analysis. This is a key file for Aquatic Invasive Species (AIS) research and management work in the state, so being able to produce a fully machine-readable and analysis-ready version of it is essential for many workflows.
 
@@ -425,8 +425,33 @@ infestedWaters$counties = gsub("Lac qui Parle", "Lac Qui Parle", infestedWaters$
 #table(sort(unname(unlist(sapply(infestedWaters$counties[!is.na(infestedWaters$counties)], str_split_1, pattern = ", ")))))
 ```
 
+An update to version 1.0.1--We now separate waterbody names in the `wb_name` column from additional location information stored in that same column.
+
+```{r sep location and wb data}
+wb_loc_delimiters = c(" from", " \\(", " downstream", " between", ", the", " connected", ", downstream", ", including", " behind", ", from", ", 500", " 500", "; portion", " upstream", ", confluence", ",either", " on", " in", " located", " north of ", " connecting", " NW", ", east branch", " to ")
+delimit_patterns = paste0("(?=", paste(wb_loc_delimiters, collapse = "|"), ")") #INCLUDES A POSITIVE LOOKAHEAD ASSERTION AT THE START TO NOT REMOVE THE DELIMITER FROM THE RESULT.
+result = str_split(infestedWaters$wb_name, delimit_patterns, n = 2) #BREAK INTO A MAX OF 2 PIECES, SO ONLY SPLIT ON FIRST INSTANCE.
+
+infestedWaters$wb_name_only = sapply(result, "[", 1)
+infestedWaters$wb_location_details = sub("^([a-z])", "\\U\\1", trimws(sapply(result, "[", 2)), perl = T) #CAPITALIZE FIRST LETTER.
+infestedWaters$wb_name = NULL
+
+#ELIMINATE UNUSUAL STARTING STRINGS AND PARENTHESES
+infestedWaters$wb_location_details = gsub("^, ", "", infestedWaters$wb_location_details)
+infestedWaters$wb_location_details = gsub("^; ", "", infestedWaters$wb_location_details)
+infestedWaters$wb_location_details = gsub("^\\(", "", infestedWaters$wb_location_details)
+infestedWaters$wb_location_details = gsub("\\)$", "", infestedWaters$wb_location_details)
+
+#NOW, REFORMAT WB_NAMES FOR STANDARDIZED APPEARANCE.
+infestedWaters$wb_name_only = stringr::str_to_title(tolower(infestedWaters$wb_name_only))
+infestedWaters$wb_location_details = sub("^([a-z])", "\\U\\1", infestedWaters$wb_location_details, perl = T) #DO AGAIN FOR THOSE THAT HAD THEIR OPENING CHARACTERS CHANGED.
+
+```
+
 With the file fully processed, we can now write it to disk:
 
 ```{r save modified}
-write.csv(infestedWaters, "infestedWaters_cleanedNInclusive.csv", row.names = FALSE)
+infestedWaters = infestedWaters %>% 
+  select(wb_name = wb_name_only, wb_location_details, counties, DOW, DOW_withSubbasin, species, year_listed, confirmed_year_inc, everything())
+write.csv(infestedWaters, "infestedWaters_cleanedNInclusive.csv", row.names = FALSE, fileEncoding = "UTF-8")
 ```
