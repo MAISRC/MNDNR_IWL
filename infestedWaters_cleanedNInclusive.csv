@@ -317,6 +317,8 @@
 "Edward",NA,"Crow Wing","18030500","18030500","zebra mussel",2017,2017,"reported","2017",FALSE,2017
 "Egg",NA,"Itasca","31081700","31081700","faucet snail",2009,2008,"connected_waterbody","connected to Winnibigoshish (11-0147)",TRUE,NA
 "Egg",NA,"Itasca","31081700","31081700","zebra mussel",2013,2012,"connected_waterbody","connected to Winnibigoshish (11-0147)",TRUE,NA
+"Eleventh Crow Wing","(East)","Hubbard","29003600","29003602","zebra mussel",2026,2026,"reported","2026",FALSE,2026
+"Eleventh Crow Wing","(Main)","Hubbard","29003600","29003601","zebra mussel",2026,2026,"reported","2026",FALSE,2026
 "Elk",NA,"Grant","26004000","26004000","zebra mussel",2017,2017,"reported","2017",FALSE,2017
 "Elk River","Downstream from Lake Orono (71-0013) to the Mississippi River","Sherburne",NA,NA,"zebra mussel",2020,2020,"connected_waterbody","connected to Orono (71-0013)",TRUE,NA
 "Elkhorn",NA,"Kandiyohi","34011900","34011900","zebra mussel",2018,2018,"reported","2018",FALSE,2018
@@ -625,6 +627,7 @@
 "Little Waverly",NA,"Wright","86010600","86010600","zebra mussel",2021,2021,"connected_waterbody","connected to Waverly (86-0114)",TRUE,NA
 "Little Winnibigoshish",NA,"Itasca","31085000","31085000","zebra mussel",2013,2017,"reported","2017",FALSE,2017
 "Little Winnibigoshish",NA,"Itasca","31085000","31085000","faucet snail",2010,2008,"connected_waterbody","connected to Winnibigoshish (11-0147)",TRUE,NA
+"Little Wolf",NA,"Cass, Hubbard","11050500","11050500","zebra mussel",2026,2026,"reported","2026",FALSE,2026
 "Lizzie",NA,"Otter Tail","56076000","56076000","zebra mussel",2009,2009,"reported","2009",FALSE,2009
 "Lobster",NA,"Douglas","21014400","21014400","zebra mussel",2014,2016,"reported","2016",FALSE,2016
 "Locke",NA,"Wright","86016800","86016800","zebra mussel",2021,2021,"reported","2021",FALSE,2021
@@ -1121,6 +1124,7 @@
 "Sarah",NA,"Murray","51006300","51006300","zebra mussel",2018,2018,"reported","2018",FALSE,2018
 "Sarah",NA,"Hennepin","27019100","27019100","Eurasian watermilfoil",1995,1990,"reported","1990",FALSE,1990
 "Sargent",NA,"Mahnomen","44010800","44010800","zebra mussel",2023,2023,"reported","2023",FALSE,2023
+"Sauer",NA,"Becker","03035500","03035500","zebra mussel",2026,2026,"reported","2026",FALSE,2026
 "Sauk",NA,"Todd","77015000","77015000","flowering rush",2009,2009,"reported","2009",FALSE,2009
 "Sauk",NA,"Todd","77015000","77015000","zebra mussel",2018,2018,"reported","2018",FALSE,2018
 "Sauk Lake","(77-0150) tributaries from their mouths upstream 500 feet or to the posted boundaries","Todd",NA,NA,"zebra mussel",2019,2018,"connected_waterbody","connected to Sauk (77-0150)",TRUE,NA
@@ -1165,6 +1169,8 @@
 "Silver",NA,"Ramsey","62000100","62000100","Eurasian watermilfoil",1995,1992,"reported","1992",FALSE,1992
 "Silver",NA,"Wright","86014000","86014000","Eurasian watermilfoil",2011,2011,"reported","2011",FALSE,2011
 "Silver Creek","From 500 feet upstream of Highway 11 to the Rainy River","Lake of the Woods",NA,NA,"spiny waterflea",2007,2007,"listing_fallback",NA,FALSE,2007
+"Six Mile",NA,"Cass","11014600","11014600","starry stonewort",2026,2026,"reported","2026",FALSE,2026
+"Six Mile",NA,"Cass","11014600","11014600","zebra mussel",2026,2026,"reported","2026",FALSE,2026
 "Skoglund Slough",NA,"Douglas","21008400","21008400","zebra mussel",2014,2013,"connected_waterbody","connected to Mary (21-0092)",TRUE,NA
 "Skogman",NA,"Isanti","30002200","30002200","Eurasian watermilfoil",2014,2014,"reported","2014",FALSE,2014
 "Skunk",NA,"Jackson","32005900","32005900","bighead carp",2012,2012,"listing_fallback",NA,FALSE,2012
@@ -1260,6 +1266,7 @@
 "Superior Tributaries",",either the entire length of the tributary or, on tributaries that have been posted, upstream to the posted boundaries","Cook, Lake, St. Louis",NA,NA,"white perch",2010,1995,"connected_waterbody","connected to Superior (16-0001)",TRUE,NA
 "Susan",NA,"Carver","10001300","10001300","Eurasian watermilfoil",2005,2004,"reported","2004",FALSE,2004
 "Susan",NA,"Carver","10001300","10001300","brittle naiad",2019,2019,"reported","2019",FALSE,2019
+"Susan",NA,"Carver","10001300","10001300","zebra mussel",2026,2023,"connected_waterbody","connected to Ann (10-0012)",TRUE,NA
 "Swains",NA,"Le Sueur","40005500","40005500","Eurasian watermilfoil",2026,2026,"reported","2026",FALSE,2026
 "Swan",NA,"Kandiyohi","34022300","34022300","zebra mussel",2018,2018,"connected_waterbody","connected to Norway (34-0251)",TRUE,NA
 "Swan",NA,"Otter Tail","56078100","56078100","zebra mussel",2019,2019,"reported","2019",FALSE,2019
@@ -1302,11 +1309,13 @@
 "Toad",NA,"Becker","03010700","03010700","zebra mussel",2024,2024,"reported","2024",FALSE,2024
 "Torgerson","(or Jorgenson)","Douglas","21031000","21031000","zebra mussel",2022,2022,"connected_waterbody","connected to Red Rock (21-0291)",TRUE,NA
 "Town Line",NA,"Cass","11019000","11019000","Eurasian watermilfoil",2009,2009,"reported","2009",FALSE,2009
+"Traverse",NA,"Traverse","78002500","78002500","zebra mussel",2026,2026,"reported","2026",FALSE,2026
 "Trout",NA,"Cook","16004900","16004900","spiny waterflea",2013,2012,"reported","2012",FALSE,2012
 "Trout",NA,"Itasca","31021600","31021600","flowering rush",2015,2015,"reported","2015",FALSE,2015
 "Trout",NA,"Itasca","31021600","31021600","zebra mussel",2023,2023,"reported","2023",FALSE,2023
 "Trowbridge",NA,"Otter Tail","56053200","56053201","zebra mussel",2021,2021,"reported","2021",FALSE,2021
 "Turner",NA,"Crow Wing","18013500","18013500","zebra mussel",2022,2022,"connected_waterbody","connected to West Rabbit (18-0093-02)",TRUE,NA
+"Tulaby",NA,"Becker, Mahnomen","44000300","44000300","zebra mussel",2026,2026,"reported","2026",FALSE,2026
 "Turtle",NA,"Becker","03065700","03065700","zebra mussel",2021,2021,"reported","2021",FALSE,2021
 "Turtle",NA,"Douglas","21009000","21009000","zebra mussel",2014,2014,"reported","2014",FALSE,2014
 "Turtle",NA,"Ramsey","62006100","62006100","Eurasian watermilfoil",2000,2000,"reported","2000",FALSE,2000
@@ -1421,6 +1430,7 @@
 "Unnamed Wetland","Located in S2, T143N, R43W","Norman","54000100","54000100","faucet snail",2013,2012,"reported","2012",FALSE,2012
 "Unnamed Wetland","NW 1/4 of S18 T117N, R21W","Hennepin","27071500","27071500","zebra mussel",2010,2016,"connected_waterbody","connected to Minnehaha Creek",TRUE,NA
 "Upper Bottle",NA,"Hubbard","29014800","29014800","faucet snail",2019,2019,"reported","2019",FALSE,2019
+"Upper Cullen",NA,"Crow Wing","18037600","18037600","zebra mussel",2026,2026,"reported","2026",FALSE,2026
 "Upper Cormorant",NA,"Becker","03058800","03058800","zebra mussel",2019,2019,"reported","2019",FALSE,2019
 "Upper Gull",NA,"Cass","11021800","11021800","zebra mussel",2010,2010,"connected_waterbody","connected to Gull (11-0305)",TRUE,NA
 "Upper Hay",NA,"Crow Wing","18041200","18041200","zebra mussel",2014,2013,"reported","2013",FALSE,2013

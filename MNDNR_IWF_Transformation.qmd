@@ -5,7 +5,7 @@ date: today
 output: html_document
 ---
 
-*VERSION 1.0.2. SEPT. 29TH 2026.*
+*VERSION 1.0.3. OCT. 30TH 2026.*
 
 This document contains all the code needed to recreate Dr. Alex Bajcz' transformation of the MN DNR's Infested Waters List document for use in programmatic work and data analysis. This is a key file for Aquatic Invasive Species (AIS) research and management work in the state, so being able to produce a fully machine-readable and analysis-ready version of it is essential for many workflows.
 
