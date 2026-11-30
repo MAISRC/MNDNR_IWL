@@ -1,7 +1,7 @@
 ﻿"wb_name","wb_location_details","counties","DOW","DOW_withSubbasin","species","year_listed","confirmed_year_inc","confirmed_year_basis","year_or_connected_wb","connected","confirmed_year"
 "Aaron",NA,"Douglas","21024200","21024200","zebra mussel",2020,2020,"reported","2020",FALSE,2020
 "Adley",NA,"Otter Tail","56003100","56003100","zebra mussel",2016,2016,"reported","2016",FALSE,2016
-"Adley Creek","From Big Birch to the Sauk River","Todd, Stearns",NA,NA,"zebra mussel",2016,2015,"connected_waterbody","connected to Big Birch (77-0084) and Sylvia (73-0249)",TRUE,NA
+"Adley Creek","From Big Birch to the Sauk River","Todd, Stearns",NA,NA,"zebra mussel",2016,2016,"connected_waterbody","connected to Big Birch (77-0084) and Sylvia (73-0249)",TRUE,NA
 "Agnes",NA,"Douglas","21005300","21005300","zebra mussel",2022,2022,"connected_waterbody","connected to Henry (21-0051)",TRUE,NA
 "Alexander",NA,"Morrison","49007900","49007900","Eurasian watermilfoil",2004,2003,"reported","2003",FALSE,2003
 "Alexander",NA,"Morrison","49007900","49007900","zebra mussel",2019,2019,"reported","2019",FALSE,2019
@@ -113,6 +113,7 @@
 "Black River","The south branch downstream of Highway 11 and the west branch downstream of Highway 147","Koochiching",NA,NA,"spiny waterflea",2007,2007,"connected_waterbody","connected to Rainy River",TRUE,NA
 "Blackduck",NA,"Beltrami","04006900","04006900","faucet snail",2018,2018,"reported","2018",FALSE,2018
 "Blackduck",NA,"Beltrami","04006900","04006900","starry stonewort",2023,2023,"reported","2023",FALSE,2023
+"Blackduck",NA,"Beltrami","04006900","04006900","zebra mussel",2026,2026,"reported","2026",FALSE,2026
 "Blackhawk",NA,"Dakota","19005900","19005900","Eurasian watermilfoil",2017,2014,"reported","2014",FALSE,2014
 "Blacks",NA,"Sherburne","71009700","71009700","zebra mussel",2021,2020,"connected_waterbody","connected to Big (71-0082)",TRUE,NA
 "Blackwater",NA,"Itasca","31056100","31056100","faucet snail",2016,2016,"reported","2016",FALSE,2016
@@ -176,7 +177,7 @@
 "Carnelian",NA,"Stearns","73003800","73003800","starry stonewort",2020,2020,"reported","2020",FALSE,2020
 "Caroline",NA,"Wright","86028100","86028100","Eurasian watermilfoil",2009,2008,"reported","2008",FALSE,2008
 "Carr",NA,"Beltrami","04014100","04014100","zebra mussel",2018,2018,"connected_waterbody","connected to Bemidji (04-0130)",TRUE,NA
-"Carver Creek","From Waconia to the Minnesota River","Carver",NA,NA,"zebra mussel",2018,2018,"connected_waterbody","connected to Waconia (10-0059), Burandt (10-0084) and Miller (10-0029)",TRUE,NA
+"Carver Creek","From Waconia to the Minnesota River","Carver",NA,NA,"zebra mussel",2018,2014,"connected_waterbody","connected to Waconia (10-0059), Burandt (10-0084) and Miller (10-0029)",TRUE,NA
 "Cass",NA,"Beltrami","04003000","04003000","starry stonewort",2016,2016,"reported","2016",FALSE,2016
 "Cass",NA,"Beltrami","04003000","04003000","zebra mussel",2014,2014,"reported","2014",FALSE,2014
 "Cate's",NA,"Scott","70001800","70001800","Eurasian watermilfoil",2007,2007,"reported","2007",FALSE,2007
@@ -863,7 +864,7 @@
 "Moon",NA,"Douglas","21022600","21022600","zebra mussel",2023,2023,"reported","2023",FALSE,2023
 "Mooney",NA,"Hennepin","27013400","27013400","Eurasian watermilfoil",2024,2024,"reported","2024",FALSE,2024
 "Moose",NA,"Beltrami","04001100","04001100","starry stonewort",2016,2016,"reported","2016",FALSE,2016
-"Moose",NA,"Wright","86027100","86027100","zebra mussel",2021,2017,"connected_waterbody","connected to West Sylvia (86-0279)",TRUE,NA
+"Moose",NA,"Wright","86027100","86027100","zebra mussel",2021,NA,"unresolved","connected to West Sylvia (86-0279)",TRUE,NA
 "Moose",NA,"Itasca","31072200","31072200","zebra mussel",2025,2025,"reported","2025",FALSE,2025
 "Morroco Mine",NA,"Crow Wing","18052000","18052000","zebra mussel",2026,2026,"reported","2026",FALSE,2026
 "Moses",NA,"Douglas","21024500","21024500","zebra mussel",2020,2020,"connected_waterbody","connected to Aaron (21-0242)",TRUE,NA
@@ -898,7 +899,7 @@
 "North Fork Crow River","Downstream of Farmington Ave. SE (west of Rockford), downstream to confluence with the Mississippi River","Wright",NA,NA,"zebra mussel",2019,2019,"reported","2019",FALSE,2019
 "North Fork Crow River","Downstream of Lake Koronis","Stearns, Wright",NA,NA,"zebra mussel",2024,2022,"connected_waterbody","connected to Koronis (73-0200)",TRUE,NA
 "North Fork Crow River","From Grove Lake to Rice Lake (73019600)","Pope, Kandiyohi, Stearns",NA,NA,"zebra mussel",2025,2024,"connected_waterbody","connected to Grove (61-0023)",TRUE,NA
-"North Fork Crow River","From Rice Lake (73-0196) to Mud Lake (73-02000-01)","Stearns",NA,NA,"zebra mussel",2025,2025,"connected_waterbody","connected to Rice (73-0196)",TRUE,NA
+"North Fork Crow River","From Rice Lake (73-0196) to Mud Lake (73-02000-01)","Stearns",NA,NA,"zebra mussel",2025,NA,"unresolved","connected to Rice (73-0196)",TRUE,NA
 "North Fowl",NA,"Cook","16003600","16003600","spiny waterflea",2010,2010,"reported","2010",FALSE,2010
 "North Lindstrom",NA,"Chisago","13003500","13003500","Eurasian watermilfoil",2006,2005,"reported","2005",FALSE,2005
 "North Long",NA,"Crow Wing","18037200","18037200","zebra mussel",2014,2014,"reported","2014",FALSE,2014
@@ -939,7 +940,7 @@
 "Otter Tail River","Downstream of Otter Tail Lake to the confluence of the Pelican River","Otter Tail",NA,NA,"zebra mussel",2017,2016,"connected_waterbody","connected to Otter Tail and East Lost",TRUE,NA
 "Otter Tail River","From 500 feet upstream of the confluence of the Pelican River downstream to the Bois De Sioux River, including 500 feet upstream into its tributaries","Otter Tail, Wilkin",NA,NA,"zebra mussel",2013,2012,"reported","2012",FALSE,2012
 "Otter Tail River","From Big Pine (56-0130) to Rush (56-0141)","Otter Tail",NA,NA,"zebra mussel",2020,2018,"connected_waterbody","connected to East Loon (56-0523)",TRUE,NA
-"Otter Tail River","Portion from the confluence of the Unnamed Creek (H-026-081-029) to Mud Lake (56022200)","Otter Tail",NA,NA,"zebra mussel",2021,2020,"connected_waterbody","connected to Long (56-0388)",TRUE,NA
+"Otter Tail River","Portion from the confluence of the Unnamed Creek (H-026-081-029) to Mud Lake (56022200)","Otter Tail",NA,NA,"zebra mussel",2021,NA,"unresolved","connected to Long (56-0388)",TRUE,NA
 "Outlet Creek","From Minnewaska to Emily","Pope",NA,NA,"zebra mussel",2012,2012,"connected_waterbody","connected to Minnewaska (61-0130)",TRUE,NA
 "Owasso",NA,"Ramsey","62005600","62005600","Eurasian watermilfoil",2000,2000,"reported","2000",FALSE,2000
 "Owasso",NA,"Ramsey","62005600","62005600","zebra mussel",2021,2021,"reported","2021",FALSE,2021
@@ -949,6 +950,7 @@
 "Paul",NA,"Otter Tail","56033500","56033500","zebra mussel",2013,2012,"reported","2012",FALSE,2012
 "Pearl",NA,"Jackson","32003300","32003300","bighead carp",2012,2012,"listing_fallback",NA,FALSE,2012
 "Pearl",NA,"Jackson","32003300","32003300","silver carp",2012,2012,"listing_fallback",NA,FALSE,2012
+"Pearl",NA,"Stearns","73003700","73003700","zebra mussel",2026,2026,"reported","2026",FALSE,2026
 "Peavey",NA,"Hennepin","27013800","27013800","zebra mussel",2012,2010,"connected_waterbody","connected to Minnetonka (27-0133)",TRUE,NA
 "Peavey",NA,"Hennepin","27013800","27013800","Eurasian watermilfoil",1999,1988,"reported","1988",FALSE,1988
 "Pelican",NA,"Otter Tail","56078600","56078600","zebra mussel",2009,2009,"reported","2009",FALSE,2009
@@ -1153,7 +1155,7 @@
 "Shady Oak",NA,"Hennepin","27008900","27008900","Eurasian watermilfoil",2019,2019,"reported","2019",FALSE,2019
 "Shady Oak",NA,"Hennepin","27008900","27008900","brittle naiad",2021,2021,"reported","2021",FALSE,2021
 "Shagawa",NA,"St. Louis","69006900","69006900","spiny waterflea",2014,2014,"listing_fallback",NA,FALSE,2014
-"Shagawa River","Between Shagawa Lake and Fall Lake","St. Louis, Lake",NA,NA,"spiny waterflea",2014,2014,"connected_waterbody","connected to Shagawa (69-0069)",TRUE,NA
+"Shagawa River","Between Shagawa Lake and Fall Lake","St. Louis, Lake",NA,NA,"spiny waterflea",2014,NA,"unresolved","connected to Shagawa (69-0069)",TRUE,NA
 "Shakopee",NA,"Mille Lacs","48001200","48001200","zebra mussel",2007,2007,"listing_fallback",NA,FALSE,2007
 "Shakopee Creek","From Norway (34-0251) to Andrew (34-0206)","Kandiyohi",NA,NA,"zebra mussel",2018,2018,"connected_waterbody","connected to Norway (34-0251)",TRUE,NA
 "Shallow Pond",NA,"Pope","61011200","61011200","zebra mussel",2012,2012,"connected_waterbody","connected to Minnewaska (61-0130)",TRUE,NA
@@ -1261,12 +1263,12 @@
 "Superior",NA,"Cook, Lake, St. Louis","16000100","16000100","VHS",2010,2010,"reported","2010",FALSE,2010
 "Superior",NA,"Cook, Lake, St. Louis","16000100","16000100","faucet snail",2014,2014,"connected_waterbody","connected to St. Louis River",TRUE,NA
 "Superior Tributaries",",either the entire length of the tributary or, on tributaries that have been posted, upstream to the posted boundaries","Cook, Lake, St. Louis",NA,NA,"round goby",2010,2010,"reported","2010",FALSE,2010
-"Superior Tributaries",",either the entire length of the tributary or, on tributaries that have been posted, upstream to the posted boundaries","Cook, Lake, St. Louis",NA,NA,"ruffe",2010,1995,"connected_waterbody","connected to Superior (16-0001)",TRUE,NA
+"Superior Tributaries",",either the entire length of the tributary or, on tributaries that have been posted, upstream to the posted boundaries","Cook, Lake, St. Louis",NA,NA,"ruffe",2010,NA,"unresolved","connected to Superior (16-0001)",TRUE,NA
 "Superior Tributaries",",either the entire length of the tributary or, on tributaries that have been posted, upstream to the posted boundaries","Cook, Lake, St. Louis",NA,NA,"VHS",2010,2010,"connected_waterbody","connected to Superior (16-0001)",TRUE,NA
-"Superior Tributaries",",either the entire length of the tributary or, on tributaries that have been posted, upstream to the posted boundaries","Cook, Lake, St. Louis",NA,NA,"white perch",2010,1995,"connected_waterbody","connected to Superior (16-0001)",TRUE,NA
+"Superior Tributaries",",either the entire length of the tributary or, on tributaries that have been posted, upstream to the posted boundaries","Cook, Lake, St. Louis",NA,NA,"white perch",2010,NA,"unresolved","connected to Superior (16-0001)",TRUE,NA
 "Susan",NA,"Carver","10001300","10001300","Eurasian watermilfoil",2005,2004,"reported","2004",FALSE,2004
 "Susan",NA,"Carver","10001300","10001300","brittle naiad",2019,2019,"reported","2019",FALSE,2019
-"Susan",NA,"Carver","10001300","10001300","zebra mussel",2026,2023,"connected_waterbody","connected to Ann (10-0012)",TRUE,NA
+"Susan",NA,"Carver","10001300","10001300","zebra mussel",2026,2026,"reported","2026",FALSE,2026
 "Swains",NA,"Le Sueur","40005500","40005500","Eurasian watermilfoil",2026,2026,"reported","2026",FALSE,2026
 "Swan",NA,"Kandiyohi","34022300","34022300","zebra mussel",2018,2018,"connected_waterbody","connected to Norway (34-0251)",TRUE,NA
 "Swan",NA,"Otter Tail","56078100","56078100","zebra mussel",2019,2019,"reported","2019",FALSE,2019
@@ -1293,6 +1295,7 @@
 "Tetonka",NA,"Le Sueur","40003100","40003100","flowering rush",2009,2008,"reported","2008",FALSE,2008
 "Tetonka",NA,"Le Sueur","40003100","40003100","Eurasian watermilfoil",2016,2016,"reported","2016",FALSE,2016
 "Third Crow Wing",NA,"Hubbard","29007700","29007700","faucet snail",2018,2016,"reported","2016",FALSE,2016
+"Third Crow Wing",NA,"Hubbard","29007700","29007700","zebra mussel",2026,2026,"reported","2026",FALSE,2026
 "Third River","Downstream of Highway 33","Itasca",NA,NA,"zebra mussel",2013,2012,"connected_waterbody","connected to Winnibigoshish (11-0147)",TRUE,NA
 "Third River","Downstream of Highway 33","Itasca",NA,NA,"faucet snail",2009,2008,"connected_waterbody","connected to Winnibigoshish (11-0147)",TRUE,NA
 "Third River Flowage","(part of Lake Winnibigoshish)","Itasca",NA,NA,"zebra mussel",2013,2012,"connected_waterbody","connected to Winnibigoshish (11-0147)",TRUE,NA
@@ -1326,7 +1329,7 @@
 "Turtle River Lake",NA,"Beltrami","04011100","04011100","starry stonewort",2022,2022,"reported","2022",FALSE,2022
 "Turtle River Lake",NA,"Beltrami","04011100","04011100","zebra mussel",2024,2024,"reported","2024",FALSE,2024
 "Tustin",NA,"Le Sueur","40006100","40006100","Eurasian watermilfoil",2022,2022,"reported","2022",FALSE,2022
-"Twelve Mile Creek","Downstream from Little Waverly (86-0106) to the confluence with the Crow River","Wright",NA,NA,"zebra mussel",2022,2021,"connected_waterbody","connected to Little Waverly (86-0106)",TRUE,NA
+"Twelve Mile Creek","Downstream from Little Waverly (86-0106) to the confluence with the Crow River","Wright",NA,NA,"zebra mussel",2022,NA,"unresolved","connected to Little Waverly (86-0106)",TRUE,NA
 "Twin",NA,"Hennepin","27004200","27004200","Eurasian watermilfoil",2007,2006,"reported","2006",FALSE,2006
 "Twin Lakes",NA,"Dakota","19002800","19002800","Eurasian watermilfoil",1997,1996,"reported","1996",FALSE,1996
 "Two Rivers",NA,"Stearns","73013800","73013800","starry stonewort",2025,2025,"reported","2025",FALSE,2025
@@ -1350,7 +1353,7 @@
 "Unnamed","(West Mud)","Douglas","21008700","21008700","zebra mussel",2025,2025,"reported","2025",FALSE,2025
 "Unnamed","(wetland along Clearwater River)","Stearns, Wright","73031200","73031200","zebra mussel",2015,2015,"connected_waterbody","connected to Clearwater (86-0252)",TRUE,NA
 "Unnamed","(wetland along Clearwater River)","Stearns, Wright","73031200","73031200","Eurasian watermilfoil",1999,1998,"reported","1998",FALSE,1998
-"Unnamed Creek","(H-026-081-029) downstream from Long Lake (56038800) to the Ottertail River","Otter Tail",NA,NA,"zebra mussel",2021,2020,"connected_waterbody","connected to Long (56-0388)",TRUE,NA
+"Unnamed Creek","(H-026-081-029) downstream from Long Lake (56038800) to the Ottertail River","Otter Tail",NA,NA,"zebra mussel",2021,NA,"unresolved","connected to Long (56-0388)",TRUE,NA
 "Unnamed Creek","Between Anderson’s Marsh and Pearl","Jackson",NA,NA,"bighead carp",2012,2012,"listing_fallback",NA,FALSE,2012
 "Unnamed Creek","Between Anderson’s Marsh and Pearl","Jackson",NA,NA,"silver carp",2012,2012,"listing_fallback",NA,FALSE,2012
 "Unnamed Creek","Between Crooked Lake and Houghtaling Creek","Lake",NA,NA,"zebra mussel",2014,2014,"connected_waterbody","connected to Crooked (38-0024)",TRUE,NA
